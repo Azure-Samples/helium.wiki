@@ -11,3 +11,4 @@ This page documents what is expected to be completed for each story/issue for it
 * Deployment completes successfully
 * Smoke test production deployment 
 
+Engineering Playbook [Definition of Done](https://github.com/microsoft/code-with-engineering-playbook/blob/master/team-agreements/definition-of-done/readme.md)
